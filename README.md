@@ -1,0 +1,2 @@
+# pratice
+os cdac iacsd
